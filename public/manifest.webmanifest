@@ -1,24 +1,27 @@
 {
+  "id": "/",
   "name": "Michael Awesiri Debe — Portfolio",
   "short_name": "Michael Debe",
   "description": "Digital Creative | Web Developer | Media Professional — Lagos State, Nigeria.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
   "background_color": "#0B0B0D",
   "theme_color": "#0B0B0D",
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "/logo-mark.png",
-      "sizes": "512x512",
+      "src": "/icon-192.png",
+      "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     },
     {
-      "src": "/logo-full.png",
-      "sizes": "1024x1024",
+      "src": "/icon-512.png",
+      "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }

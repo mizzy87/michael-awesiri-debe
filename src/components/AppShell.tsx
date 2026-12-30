@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
   ArrowUpRight,
@@ -18,11 +18,17 @@ import {
   PanelLeftOpen,
   ScrollText,
   Search,
+  Smartphone,
   Sparkles,
   User,
   Wrench,
   X,
 } from 'lucide-react';
+
+interface BeforeInstallPromptEvent extends Event {
+  prompt: () => Promise<void>;
+  userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>;
+}
 import {
   APP_SECTIONS,
   MOBILE_PRIMARY_TABS,
@@ -83,6 +89,30 @@ export function AppShell({
 }: AppShellProps) {
   const [railCollapsed, setRailCollapsed] = useState(false);
   const [mobileSheetOpen, setMobileSheetOpen] = useState(false);
+  const [installPrompt, setInstallPrompt] = useState<BeforeInstallPromptEvent | null>(null);
+
+  useEffect(() => {
+    const handler = (e: Event) => {
+      e.preventDefault();
+      setInstallPrompt(e as BeforeInstallPromptEvent);
+    };
+    const installedHandler = () => setInstallPrompt(null);
+    window.addEventListener('beforeinstallprompt', handler);
+    window.addEventListener('appinstalled', installedHandler);
+    return () => {
+      window.removeEventListener('beforeinstallprompt', handler);
+      window.removeEventListener('appinstalled', installedHandler);
+    };
+  }, []);
+
+  const handleInstallApp = async () => {
+    if (!installPrompt) return;
+    await installPrompt.prompt();
+    const { outcome } = await installPrompt.userChoice;
+    if (outcome === 'accepted') {
+      setInstallPrompt(null);
+    }
+  };
 
   const currentMeta =
     APP_SECTIONS.find((s) => s.id === activeSection) ?? APP_SECTIONS[0];
@@ -326,6 +356,18 @@ export function AppShell({
 
           {/* Right: App Controls (Command Palette, View Mode Switcher, Contact CTA, Mobile All-Views Sheet) */}
           <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+            {/* Native PWA Install Button when supported by phone/browser */}
+            {installPrompt && (
+              <button
+                type="button"
+                onClick={handleInstallApp}
+                className="inline-flex items-center gap-1.5 h-9 px-2.5 sm:px-3 bg-[#287BFF] hover:bg-[#1D6AE8] text-white font-mono-tech text-[10px] tracking-[0.14em] uppercase transition-colors cursor-pointer"
+              >
+                <Smartphone className="w-3.5 h-3.5" />
+                <span>Install App</span>
+              </button>
+            )}
+
             {/* Quick Jump Command Palette Trigger */}
             <button
               type="button"
