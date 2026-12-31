@@ -94,14 +94,14 @@ export function Hero({ onNavigate }: HeroProps) {
               Portfolio Monograph — Edition 2026
             </motion.p>
 
-            {/* Stacked Editorial Display Name */}
-            <h1 className="font-bold tracking-[-0.04em] leading-[0.94] text-white uppercase">
+            {/* Stacked Classic Editorial Display Name */}
+            <h1 className="font-semibold tracking-[0.015em] leading-[1.02] text-white uppercase">
               <span className="block overflow-hidden">
                 <motion.span
                   initial={{ y: '100%', opacity: 0 }}
                   animate={{ y: '0%', opacity: 1 }}
                   transition={{ duration: 0.75, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
-                  className="block text-[clamp(2.55rem,9vw,5.75rem)]"
+                  className="block text-[clamp(2.5rem,8.5vw,5.4rem)]"
                 >
                   {PROFILE.firstName}
                 </motion.span>
@@ -111,7 +111,7 @@ export function Hero({ onNavigate }: HeroProps) {
                   initial={{ y: '100%', opacity: 0 }}
                   animate={{ y: '0%', opacity: 1 }}
                   transition={{ duration: 0.8, delay: 0.34, ease: [0.22, 1, 0.36, 1] }}
-                  className="block text-[clamp(1.95rem,5.2vw,4.35rem)] text-white/95"
+                  className="block text-[clamp(1.85rem,4.9vw,4.05rem)] text-white/95"
                 >
                   {PROFILE.lastName}
                   <span className="text-[#287BFF]">.</span>
