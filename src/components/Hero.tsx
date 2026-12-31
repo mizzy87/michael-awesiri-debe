@@ -212,11 +212,11 @@ export function Hero({ onNavigate }: HeroProps) {
               {/* Official Portrait Photograph */}
               <div className="relative aspect-[4/5] w-full bg-[#0F1013] border border-white/10 overflow-hidden group">
                 <img
-                  src="/portrait.jpg"
+                  src="/portrait.jpg?v=2"
                   alt="Michael Awesiri Debe — Digital Creative, Web Developer & Media Professional"
                   loading="eager"
                   fetchPriority="high"
-                  className="w-full h-full object-cover object-[50%_18%] transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                  className="w-full h-full object-cover object-[50%_12%] transition-transform duration-700 ease-out group-hover:scale-[1.02]"
                 />
 
                 {/* Subtle editorial vignette at lower edge for dark-frame cohesion */}
