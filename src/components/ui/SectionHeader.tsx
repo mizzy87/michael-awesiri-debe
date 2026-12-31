@@ -36,12 +36,12 @@ export function SectionHeader({
         )}
       </div>
 
-      <h2 className="text-3xl sm:text-4xl lg:text-5xl font-medium tracking-[-0.01em] text-white leading-[1.12] max-w-4xl">
+      <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-[-0.025em] text-white leading-[1.1] max-w-4xl">
         {title}
         {italicAccent && (
           <>
             {' '}
-            <span className="font-editorial italic font-normal text-[#92959D] tracking-normal text-[1.12em]">
+            <span className="font-editorial font-light text-[#92959D]">
               {italicAccent}
             </span>
           </>
