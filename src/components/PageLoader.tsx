@@ -33,9 +33,9 @@ export function PageLoader() {
             className="flex flex-col items-center gap-5"
           >
             <img
-              src="/logo-full.png"
-              alt="Michael Awesiri Debe"
-              className="w-44 sm:w-52 h-auto object-contain"
+              src="/logo-mark.png"
+              alt="Michael Debe"
+              className="w-28 sm:w-32 h-auto object-contain"
             />
             <div className="w-40 h-px bg-white/10 overflow-hidden">
               <motion.div
@@ -46,6 +46,9 @@ export function PageLoader() {
                 className="h-full bg-[#287BFF]"
               />
             </div>
+            <span className="font-mono-tech text-[10px] tracking-[0.26em] uppercase text-[#92959D]">
+              Michael Debe
+            </span>
           </motion.div>
         </motion.div>
       )}

@@ -101,7 +101,7 @@ export function Hero({ onNavigate }: HeroProps) {
                   initial={{ y: '100%', opacity: 0 }}
                   animate={{ y: '0%', opacity: 1 }}
                   transition={{ duration: 0.75, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
-                  className="block text-[clamp(2.55rem,8.8vw,5.6rem)]"
+                  className="block text-[clamp(2.85rem,9.2vw,5.8rem)]"
                 >
                   {PROFILE.firstName}
                 </motion.span>
@@ -111,7 +111,7 @@ export function Hero({ onNavigate }: HeroProps) {
                   initial={{ y: '100%', opacity: 0 }}
                   animate={{ y: '0%', opacity: 1 }}
                   transition={{ duration: 0.8, delay: 0.34, ease: [0.22, 1, 0.36, 1] }}
-                  className="block text-[clamp(1.9rem,5vw,4.2rem)] text-white/95"
+                  className="block text-[clamp(2.85rem,9.2vw,5.8rem)] text-white/95"
                 >
                   {PROFILE.lastName}
                   <span className="text-[#287BFF]">.</span>
@@ -179,7 +179,7 @@ export function Hero({ onNavigate }: HeroProps) {
 
               <a
                 href={PROFILE.cvPdfPath}
-                download="Michael_Awesiri_Debe_CV.pdf"
+                download="Michael_Debe_CV.pdf"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-white/12 hover:border-[#287BFF] text-[#92959D] hover:text-white px-5 py-4 text-xs font-medium tracking-[0.16em] uppercase transition-colors"
               >
                 <Download className="w-3.5 h-3.5 text-[#287BFF]" />
@@ -213,7 +213,7 @@ export function Hero({ onNavigate }: HeroProps) {
               <div className="relative aspect-[4/5] w-full bg-[#0F1013] border border-white/10 overflow-hidden group">
                 <img
                   src="/portrait.jpg?v=2"
-                  alt="Michael Awesiri Debe — Digital Creative, Web Developer & Media Professional"
+                  alt="Michael Debe — Digital Creative, Web Developer & Media Professional"
                   loading="eager"
                   fetchPriority="high"
                   className="w-full h-full object-cover object-[50%_12%] transition-transform duration-700 ease-out group-hover:scale-[1.02]"
@@ -234,7 +234,7 @@ export function Hero({ onNavigate }: HeroProps) {
 
               {/* Frame Footer Caption */}
               <div className="mt-3.5 flex items-center justify-between text-[11px] text-[#92959D]">
-                <span>Michael Awesiri Debe — Lagos</span>
+                <span>Michael Debe — Lagos</span>
                 <span className="font-mono-tech text-[10px] uppercase tracking-[0.14em] text-white/45">
                   Digital Creative
                 </span>

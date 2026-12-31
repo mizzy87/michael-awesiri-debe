@@ -61,7 +61,7 @@ export function ResumeSection() {
 
             <a
               href={PROFILE.cvPdfPath}
-              download="Michael_Awesiri_Debe_CV.pdf"
+              download="Michael_Debe_CV.pdf"
               className="inline-flex items-center gap-2 bg-[#287BFF] hover:bg-[#1D6AE8] text-white px-5 py-3 text-xs font-semibold tracking-[0.16em] uppercase transition-colors"
             >
               <Download className="w-3.5 h-3.5" />

@@ -172,7 +172,7 @@ export function CommandPalette({
 
                 <a
                   href={PROFILE.cvPdfPath}
-                  download="Michael_Awesiri_Debe_CV.pdf"
+                  download="Michael_Debe_CV.pdf"
                   onClick={onClose}
                   className="w-full flex items-center justify-between px-3 py-2.5 text-sm text-white/90 hover:bg-[#18191D] transition-colors"
                 >
@@ -224,7 +224,7 @@ export function CommandPalette({
             </div>
 
             <div className="px-4 py-2.5 border-t border-white/10 bg-[#0B0B0D] flex items-center justify-between font-mono-tech text-[10px] uppercase tracking-[0.14em] text-[#92959D]">
-              <span>Michael Awesiri Debe — App Navigation</span>
+              <span>Michael Debe — App Navigation</span>
               <span>ESC to close</span>
             </div>
           </motion.div>

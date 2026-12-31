@@ -53,7 +53,7 @@ export function PhotographyGallery() {
 
         <p className="text-sm sm:text-base text-[#92959D] max-w-2xl mb-12 leading-relaxed">
           Structured for large editorial compositions with interactive full-frame preview.
-          Each plate below is a clearly labelled placeholder awaiting Michael Awesiri
+          Each plate below is a clearly labelled placeholder awaiting Michael
           Debe&apos;s original photographs.
         </p>
 

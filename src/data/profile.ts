@@ -23,9 +23,9 @@ export const NAV_ITEMS: NavItem[] = [
 
 export const PROFILE = {
   firstName: 'MICHAEL',
-  lastName: 'AWESIRI DEBE',
-  fullName: 'Michael Awesiri Debe',
-  monogram: 'M.A.D',
+  lastName: 'DEBE',
+  fullName: 'Michael Debe',
+  monogram: 'M.D',
   title: 'Digital Creative | Web Developer | Media Professional',
   positioning:
     'A multidisciplinary digital creative working across web development, artificial intelligence, digital marketing, media, content creation and entrepreneurship.',

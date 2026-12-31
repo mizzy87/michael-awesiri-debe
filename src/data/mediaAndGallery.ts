@@ -78,7 +78,7 @@ export const PHOTOGRAPHY_FRAMES: PhotoFrame[] = [
     id: 'frame-01',
     frameNumber: 'FRAME 01',
     seriesLabel: 'Editorial Portrait Study',
-    caption: 'Placeholder — Reserved for original vertical portrait photography by Michael Awesiri Debe.',
+    caption: 'Placeholder — Reserved for original vertical portrait photography by Michael Debe.',
     aspectClass: 'aspect-[4/5]',
     gridSpanClass: 'md:col-span-5',
     locationNote: '4:5 Vertical Composition',

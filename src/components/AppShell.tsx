@@ -144,7 +144,7 @@ export function AppShell({
           >
             <img
               src="/logo-mark.png"
-              alt="Michael Awesiri Debe logo"
+              alt="Michael Debe logo"
               className="h-8 w-auto object-contain shrink-0 transition-transform duration-200 group-hover:scale-[1.04]"
             />
             {!railCollapsed && (
@@ -275,7 +275,7 @@ export function AppShell({
           <div className={`flex items-center gap-2 ${railCollapsed ? 'flex-col' : ''}`}>
             <a
               href={PROFILE.cvPdfPath}
-              download="Michael_Awesiri_Debe_CV.pdf"
+              download="Michael_Debe_CV.pdf"
               title="Download CV (PDF)"
               className={`inline-flex items-center justify-center gap-2 border border-white/12 hover:border-[#287BFF] bg-[#18191D] text-white text-[11px] font-medium tracking-[0.12em] uppercase transition-colors ${
                 railCollapsed ? 'w-10 h-10 p-0' : 'flex-1 py-2.5 px-3'
@@ -333,7 +333,7 @@ export function AppShell({
             >
               <img
                 src="/logo-mark.png"
-                alt="Michael Awesiri Debe logo"
+                alt="Michael Debe logo"
                 className="h-7 w-auto object-contain"
               />
             </button>
@@ -342,7 +342,7 @@ export function AppShell({
 
             <div className="flex items-center gap-2.5 min-w-0 font-mono-tech text-xs">
               <span className="hidden lg:inline-block text-[#92959D] uppercase tracking-[0.16em]">
-                M.A.D
+                M.D
               </span>
               <span className="hidden lg:inline-block text-white/25">/</span>
               <span className="text-[#287BFF] font-medium shrink-0">
@@ -515,7 +515,7 @@ export function AppShell({
                     App Navigation
                   </p>
                   <p className="text-base font-semibold text-white">
-                    Michael Awesiri Debe
+                    Michael Debe
                   </p>
                 </div>
                 <button
@@ -592,7 +592,7 @@ export function AppShell({
               <div className="mt-5 pt-4 border-t border-white/10 grid grid-cols-2 gap-2.5">
                 <a
                   href={PROFILE.cvPdfPath}
-                  download="Michael_Awesiri_Debe_CV.pdf"
+                  download="Michael_Debe_CV.pdf"
                   className="inline-flex items-center justify-center gap-2 py-3 border border-white/15 bg-[#0B0B0D] text-xs font-medium text-white"
                 >
                   <Download className="w-3.5 h-3.5 text-[#287BFF]" />

@@ -2,7 +2,7 @@
  * Exact factual Curriculum Vitae data sourced verbatim from Michael_Debe_CV.docx
  */
 export const CV_DOCUMENT = {
-  fullName: 'MICHAEL AWESIRI DEBE',
+  fullName: 'MICHAEL DEBE',
   headline: 'Frontend Web Developer (React) | AI-Assisted Development',
   contactLine: {
     email: 'michaeldebe25@gmail.com',

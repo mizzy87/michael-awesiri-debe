@@ -22,7 +22,7 @@ export function Footer({ onNavigate }: FooterProps) {
             <div className="flex items-center gap-3.5">
               <img
                 src="/logo-mark.png"
-                alt="Michael Awesiri Debe logo"
+                alt="Michael Debe logo"
                 className="h-10 w-auto object-contain"
               />
               <div className="flex items-baseline gap-1 text-base sm:text-lg font-bold tracking-[0.18em] text-white uppercase">
@@ -66,7 +66,7 @@ export function Footer({ onNavigate }: FooterProps) {
           <div className="lg:col-span-3 flex flex-col items-start lg:items-end justify-between gap-5">
             <a
               href={PROFILE.cvPdfPath}
-              download="Michael_Awesiri_Debe_CV.pdf"
+              download="Michael_Debe_CV.pdf"
               className="inline-flex items-center gap-2 border border-white/15 hover:border-[#287BFF] bg-[#18191D] px-4 py-2.5 text-xs font-medium tracking-[0.14em] uppercase text-white transition-colors"
             >
               <Download className="w-3.5 h-3.5 text-[#287BFF]" />
